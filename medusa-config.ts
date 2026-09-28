@@ -58,6 +58,15 @@ module.exports = defineConfig({
               webhookSecret: process.env.STRIPE_WEBHOOK_SECRET,
             },
           },
+          {
+            resolve: "./src/modules/bank-transfer",
+            id: "bank_transfer",
+            options: {
+              accountName: process.env.BANK_TRANSFER_ACCOUNT_NAME,
+              iban: process.env.BANK_TRANSFER_IBAN,
+              bic: process.env.BANK_TRANSFER_BIC,
+            },
+          },
         ],
       },
     },

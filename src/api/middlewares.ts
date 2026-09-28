@@ -1,5 +1,6 @@
 import { authenticate, defineMiddlewares, validateAndTransformBody } from "@medusajs/framework/http"
 import { StoreConvertGuestToCustomer } from "./store/customers/convert-guest/validators"
+import { StoreUpdatePaymentPreference } from "./store/customers/me/payment-preference/validators"
 
 export default defineMiddlewares({
   routes: [
@@ -18,6 +19,14 @@ export default defineMiddlewares({
         }),
         validateAndTransformBody(StoreConvertGuestToCustomer),
       ],
+    },
+    {
+      // Auth itself is already covered by Medusa's native
+      // `ALL /store/customers/me*` middleware (see this route's own
+      // handler for details) — this entry only adds body validation.
+      method: ["PUT"],
+      matcher: "/store/customers/me/payment-preference",
+      middlewares: [validateAndTransformBody(StoreUpdatePaymentPreference)],
     },
   ],
 })
