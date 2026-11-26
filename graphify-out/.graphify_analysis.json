@@ -1,0 +1,302 @@
+{
+  "communities": {
+    "0": [
+      "medusa_config",
+      "ref_medusajs_framework",
+      "src_api_admin_custom_route",
+      "src_api_admin_custom_route_get",
+      "src_api_store_custom_route",
+      "src_api_store_custom_route_get",
+      "src_api_store_customers_email_status_route",
+      "src_api_store_customers_email_status_route_emailstatus",
+      "src_api_store_customers_email_status_route_get",
+      "src_api_store_customers_email_status_route_queryschema",
+      "src_modules_bank_transfer_index",
+      "src_modules_bank_transfer_service",
+      "src_modules_bank_transfer_service_banktransferoptions",
+      "src_modules_bank_transfer_service_injecteddependencies",
+      "src_scripts_debug_guest_conversion",
+      "src_scripts_debug_guest_conversion_debugguestconversion",
+      "src_subscribers_order_transfer_requested",
+      "src_subscribers_order_transfer_requested_config",
+      "src_subscribers_order_transfer_requested_ordertransferrequestedeventdata",
+      "src_subscribers_order_transfer_requested_ordertransferrequestedhandler",
+      "src_subscribers_password_reset",
+      "src_subscribers_password_reset_config",
+      "src_subscribers_password_reset_passwordreseteventdata",
+      "src_subscribers_password_reset_passwordresethandler"
+    ],
+    "1": [
+      "package",
+      "package_description",
+      "package_engines",
+      "package_engines_node",
+      "package_license",
+      "package_name",
+      "package_version",
+      "ref_awilix",
+      "ref_medusajs_admin_sdk",
+      "ref_medusajs_cli",
+      "ref_medusajs_payment_stripe",
+      "ref_medusajs_test_utils",
+      "ref_pg",
+      "ref_prop_types",
+      "ref_react",
+      "ref_react_dom",
+      "ref_swc_core",
+      "ref_ts_node",
+      "ref_types_node",
+      "ref_types_react",
+      "ref_types_react_dom",
+      "ref_typescript",
+      "ref_vite"
+    ],
+    "2": [
+      "src_modules_email_notifications_index",
+      "src_modules_email_notifications_service",
+      "src_modules_email_notifications_service_emailnotificationprovideroptions",
+      "src_modules_email_notifications_service_emailnotificationproviderservice",
+      "src_modules_email_notifications_service_emailnotificationproviderservice_constructor",
+      "src_modules_email_notifications_service_emailnotificationproviderservice_send",
+      "src_modules_email_notifications_service_emailnotificationproviderservice_validateoptions",
+      "src_modules_email_notifications_service_emailtemplatefn",
+      "src_modules_email_notifications_service_injecteddependencies",
+      "src_modules_email_notifications_service_templates",
+      "src_modules_email_notifications_templates_order_placed",
+      "src_modules_email_notifications_templates_order_placed_formatmoney",
+      "src_modules_email_notifications_templates_order_placed_orderplaceddata",
+      "src_modules_email_notifications_templates_order_placed_orderplacedemail",
+      "src_modules_email_notifications_templates_order_placed_orderplaceditem",
+      "src_modules_email_notifications_templates_order_transfer_requested",
+      "src_modules_email_notifications_templates_order_transfer_requested_ordertransferrequesteddata",
+      "src_modules_email_notifications_templates_order_transfer_requested_ordertransferrequestedemail",
+      "src_modules_email_notifications_templates_password_reset",
+      "src_modules_email_notifications_templates_password_reset_passwordresetdata",
+      "src_modules_email_notifications_templates_password_reset_passwordresetemail"
+    ],
+    "3": [
+      "tsconfig",
+      "tsconfig_compileroptions",
+      "tsconfig_compileroptions_allowsyntheticdefaultimports",
+      "tsconfig_compileroptions_baseurl",
+      "tsconfig_compileroptions_declaration",
+      "tsconfig_compileroptions_emitdecoratormetadata",
+      "tsconfig_compileroptions_esmoduleinterop",
+      "tsconfig_compileroptions_experimentaldecorators",
+      "tsconfig_compileroptions_forceconsistentcasinginfilenames",
+      "tsconfig_compileroptions_jsx",
+      "tsconfig_compileroptions_module",
+      "tsconfig_compileroptions_moduleresolution",
+      "tsconfig_compileroptions_outdir",
+      "tsconfig_compileroptions_resolvejsonmodule",
+      "tsconfig_compileroptions_rootdir",
+      "tsconfig_compileroptions_skiplibcheck",
+      "tsconfig_compileroptions_sourcemap",
+      "tsconfig_compileroptions_strict",
+      "tsconfig_compileroptions_target",
+      "tsconfig_exclude",
+      "tsconfig_include"
+    ],
+    "4": [
+      "src_admin_tsconfig",
+      "src_admin_tsconfig_compileroptions",
+      "src_admin_tsconfig_compileroptions_allowimportingtsextensions",
+      "src_admin_tsconfig_compileroptions_isolatedmodules",
+      "src_admin_tsconfig_compileroptions_jsx",
+      "src_admin_tsconfig_compileroptions_lib",
+      "src_admin_tsconfig_compileroptions_module",
+      "src_admin_tsconfig_compileroptions_moduleresolution",
+      "src_admin_tsconfig_compileroptions_noemit",
+      "src_admin_tsconfig_compileroptions_resolvejsonmodule",
+      "src_admin_tsconfig_compileroptions_skiplibcheck",
+      "src_admin_tsconfig_compileroptions_strict",
+      "src_admin_tsconfig_compileroptions_target",
+      "src_admin_tsconfig_compileroptions_usedefineforclassfields",
+      "src_admin_tsconfig_include"
+    ],
+    "5": [
+      "src_modules_bank_transfer_service_banktransferproviderservice",
+      "src_modules_bank_transfer_service_banktransferproviderservice_authorizepayment",
+      "src_modules_bank_transfer_service_banktransferproviderservice_cancelpayment",
+      "src_modules_bank_transfer_service_banktransferproviderservice_capturepayment",
+      "src_modules_bank_transfer_service_banktransferproviderservice_constructor",
+      "src_modules_bank_transfer_service_banktransferproviderservice_deletepayment",
+      "src_modules_bank_transfer_service_banktransferproviderservice_getpaymentstatus",
+      "src_modules_bank_transfer_service_banktransferproviderservice_getwebhookactionanddata",
+      "src_modules_bank_transfer_service_banktransferproviderservice_initiatepayment",
+      "src_modules_bank_transfer_service_banktransferproviderservice_refundpayment",
+      "src_modules_bank_transfer_service_banktransferproviderservice_retrievepayment",
+      "src_modules_bank_transfer_service_banktransferproviderservice_updatepayment",
+      "src_modules_bank_transfer_service_banktransferproviderservice_validateoptions"
+    ],
+    "6": [
+      "package_devdependencies",
+      "package_devdependencies_medusajs_test_utils",
+      "package_devdependencies_prop_types",
+      "package_devdependencies_react",
+      "package_devdependencies_react_dom",
+      "package_devdependencies_swc_core",
+      "package_devdependencies_ts_node",
+      "package_devdependencies_types_node",
+      "package_devdependencies_types_react",
+      "package_devdependencies_types_react_dom",
+      "package_devdependencies_typescript",
+      "package_devdependencies_vite"
+    ],
+    "7": [
+      "src_api_middlewares",
+      "src_api_store_customers_convert_guest_validators",
+      "src_api_store_customers_convert_guest_validators_storeconvertguesttocustomer",
+      "src_api_store_customers_me_payment_preference_route",
+      "src_api_store_customers_me_payment_preference_route_get",
+      "src_api_store_customers_me_payment_preference_route_put",
+      "src_api_store_customers_me_payment_preference_validators",
+      "src_api_store_customers_me_payment_preference_validators_storeupdatepaymentpreference",
+      "src_api_store_customers_me_payment_preference_validators_storeupdatepaymentpreferencetype"
+    ],
+    "8": [
+      "src_api_store_customers_convert_guest_route",
+      "src_api_store_customers_convert_guest_route_post",
+      "src_api_store_customers_convert_guest_validators_storeconvertguesttocustomertype",
+      "src_workflows_convert_guest_to_customer",
+      "src_workflows_convert_guest_to_customer_convertguesttocustomerworkflow",
+      "src_workflows_convert_guest_to_customer_convertguesttocustomerworkflowid",
+      "src_workflows_convert_guest_to_customer_convertguesttocustomerworkflowinput",
+      "src_workflows_convert_guest_to_customer_findguestcustomerbyemailstep",
+      "src_workflows_convert_guest_to_customer_promoteguestcustomerstep"
+    ],
+    "9": [
+      "package_dependencies",
+      "package_dependencies_awilix",
+      "package_dependencies_medusajs_admin_sdk",
+      "package_dependencies_medusajs_cli",
+      "package_dependencies_medusajs_framework",
+      "package_dependencies_medusajs_medusa",
+      "package_dependencies_medusajs_payment_stripe",
+      "package_dependencies_pg"
+    ],
+    "10": [
+      "ref_medusajs_medusa",
+      "src_api_admin_orders_id_bank_transfer_confirm_route",
+      "src_api_admin_orders_id_bank_transfer_confirm_route_post",
+      "src_workflows_confirm_bank_transfer",
+      "src_workflows_confirm_bank_transfer_confirmbanktransferworkflow",
+      "src_workflows_confirm_bank_transfer_confirmbanktransferworkflowid",
+      "src_workflows_confirm_bank_transfer_confirmbanktransferworkflowinput",
+      "src_workflows_confirm_bank_transfer_getpendingbanktransfersessionstep"
+    ],
+    "11": [
+      "package_scripts",
+      "package_scripts_build",
+      "package_scripts_dev",
+      "package_scripts_seo_dashboard_medusa",
+      "package_scripts_start"
+    ],
+    "12": [
+      "src_subscribers_order_placed",
+      "src_subscribers_order_placed_config",
+      "src_subscribers_order_placed_orderplacedeventdata",
+      "src_subscribers_order_placed_orderplacedhandler"
+    ],
+    "13": [
+      "start",
+      "start_sh__entry"
+    ]
+  },
+  "cohesion": {
+    "0": 0.08695652173913043,
+    "1": 0.08695652173913043,
+    "2": 0.11904761904761904,
+    "3": 0.09523809523809523,
+    "4": 0.13333333333333333,
+    "5": 0.15384615384615385,
+    "6": 0.16666666666666666,
+    "7": 0.3055555555555556,
+    "8": 0.3333333333333333,
+    "9": 0.25,
+    "10": 0.35714285714285715,
+    "11": 0.4,
+    "12": 0.5,
+    "13": 1.0
+  },
+  "gods": [
+    {
+      "id": "ref_medusajs_framework",
+      "label": "@medusajs/framework",
+      "degree": 21
+    },
+    {
+      "id": "tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 18
+    },
+    {
+      "id": "src_modules_bank_transfer_service_banktransferproviderservice",
+      "label": "BankTransferProviderService",
+      "degree": 14
+    },
+    {
+      "id": "src_admin_tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 13
+    },
+    {
+      "id": "package_scripts",
+      "label": "scripts",
+      "degree": 5
+    },
+    {
+      "id": "src_modules_email_notifications_service_emailnotificationproviderservice",
+      "label": "EmailNotificationProviderService",
+      "degree": 5
+    },
+    {
+      "id": "src_workflows_convert_guest_to_customer_convertguesttocustomerworkflow",
+      "label": "convertGuestToCustomerWorkflow",
+      "degree": 5
+    },
+    {
+      "id": "src_workflows_confirm_bank_transfer_confirmbanktransferworkflow",
+      "label": "confirmBankTransferWorkflow",
+      "degree": 4
+    },
+    {
+      "id": "ref_medusajs_medusa",
+      "label": "@medusajs/medusa",
+      "degree": 3
+    },
+    {
+      "id": "src_modules_email_notifications_templates_order_placed_orderplacedemail",
+      "label": "orderPlacedEmail()",
+      "degree": 3
+    }
+  ],
+  "surprises": [
+    {
+      "source": "POST()",
+      "target": "convertGuestToCustomerWorkflow",
+      "source_files": [
+        "src/api/store/customers/convert-guest/route.ts",
+        "src/workflows/convert-guest-to-customer.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "peripheral node `POST()` unexpectedly reaches hub `convertGuestToCustomerWorkflow`"
+    },
+    {
+      "source": "POST()",
+      "target": "confirmBankTransferWorkflow",
+      "source_files": [
+        "src/api/admin/orders/[id]/bank-transfer/confirm/route.ts",
+        "src/workflows/confirm-bank-transfer.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}
